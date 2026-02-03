@@ -1,0 +1,169 @@
+       /* Reset y Base */
+       * { box-sizing: border-box; }
+       body {
+           margin:0;
+           font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+           background: #f7f3f0; /* Fondo más cálido */
+           color:#444;
+           line-height:1.5;
+       }
+       h1, h2, h3 { font-family: 'Lora', Georgia, serif; }
+
+       /* Contenedor */
+       .wrap { width: 1020px; max-width:96%; margin: 0 auto; }
+
+       /* --- Encabezado --- */
+       header {
+           background:#fff;
+           border-bottom:3px solid #e0d9d4; /* Borde más grueso y cálido */
+           padding:12px 0;
+           display:grid;
+           grid-template-columns: 1fr auto 1fr; /* 3 columnas para alinear elementos */
+           align-items:center;
+       }
+
+       .branding { display:flex; align-items:center; gap:10px; }
+       .branding img { width:60px; height:auto; display:block; filter: grayscale(10%) sepia(20%); } /* Filtro para simular un color diferente */
+       .site-title { font-size:24px; font-weight:700; color:#b05200; margin:0; } /* Tono naranja/marrón */
+       .site-sub { color:#888; font-size:12px; margin-top:2px; }
+
+       nav.toplinks {
+           display:flex;
+           gap:16px;
+           font-size:14px;
+           font-weight:600;
+       }
+       nav.toplinks a {
+           text-decoration:none;
+           color:#777;
+           padding:4px 0;
+       }
+       nav.toplinks a:hover { color:#b05200; }
+       nav.toplinks a:last-child { color:#b05200; font-weight:700; } /* Destacar DONATE */
+
+       .login-links { text-align:right; font-size:12px; color:#888; margin-right: 20px; }
+       .login-links a { color:#888; text-decoration:none; }
+       .login-links a:hover { text-decoration:underline; }
+
+       /* --- Título y Pestañas --- */
+       .page-header { margin:24px 0 10px; padding-bottom:12px; }
+       h1.page-title { color:#6b461b; font-size:32px; margin:0 0 10px; font-weight:700; border-bottom:1px solid #ddd; padding-bottom:10px; }
+
+       .tabs { display:flex; gap:0; flex-wrap:wrap; background:#fff; border:1px solid #ccc; border-radius:4px; overflow:hidden; }
+       .tabs a {
+           display:block;
+           padding:8px 15px;
+           text-decoration:none;
+           color:#555;
+           font-weight:600;
+           font-size:14px;
+           border-right:1px solid #e0e0e0;
+       }
+       .tabs a.active { background:#e8e3e0; color:#6b461b; font-weight:700; }
+       .tabs a:hover:not(.active) { background:#f5f5f5; }
+
+       /* --- Layout de Contenido --- */
+       .layout { display:grid; grid-template-columns: 2.5fr 1fr; gap:30px; align-items:start; padding-top:15px; }
+
+       /* Área de Programa (Izquierda) */
+       .program-card {
+           background:#fff;
+           padding:25px;
+           border-radius:4px;
+           border:1px solid #e0e0e0;
+           box-shadow:0 4px 0 rgba(0,0,0,0.02);
+       }
+       .program-card h2 { color:#b05200; margin-top:0; font-size:24px; }
+       .program-card p { color:#555; margin-bottom:15px; font-size:15px; }
+
+       .program-illustration {
+           float:left; /* Ilustración a la izquierda para cambiar el flujo */
+           width:160px;
+           height:100px;
+           margin-right:20px;
+           margin-bottom:10px;
+           opacity:0.9;
+       }
+
+       .section-heading { color:#6b461b; font-weight:700; margin: 20px 0 10px; font-size:18px; border-bottom:1px dotted #e0e0e0; padding-bottom:5px; }
+
+       /* Grid de Post-its */
+       .spaces-grid {
+           display:grid;
+           grid-template-columns: repeat(2, 1fr);
+           gap:20px;
+           margin-top:20px;
+       }
+
+       .space {
+           padding:18px;
+           border-radius:4px;
+           min-height:100px;
+           box-shadow: 0 4px 0 rgba(0,0,0,0.06);
+           transition:box-shadow .15s ease;
+           border:1px solid rgba(0,0,0,0.08);
+           font-size:14px;
+           transform: skew(-0.5deg); /* Ligera inclinación diferente */
+       }
+       .space:hover { box-shadow: 0 8px 0 rgba(0,0,0,0.1); }
+
+       /* Variantes de colores CÁLIDOS */
+       .p-rose { background:#fce5e1; color:#333; } /* Rosa suave */
+       .p-green { background:#e2f5e2; color:#033; } /* Verde suave */
+       .p-yellow { background:#fff5d0; color:#333; } /* Amarillo/Crema */
+       .p-blue { background:#e1f0fc; color:#033; } /* Azul pálido */
+       .p-peach { background:#fff0e6; color:#333; } /* Melocotón */
+       .p-mint { background:#e1f9f2; color:#033; } /* Menta pálido */
+       .p-lav { background:#f5e1fc; color:#333; } /* Lavanda suave */
+
+       .space strong { display:block; margin-bottom:6px; font-weight:700; color:#b05200; font-family: 'Lora', serif; font-size:1.1em; }
+
+       /* Sidebar (Derecha) */
+       aside.sidebar {
+           background:#fff;
+           border:1px solid #e0e0e0;
+           border-radius:4px;
+           padding:20px;
+           box-shadow:0 4px 0 rgba(0,0,0,0.02);
+           font-size:14px;
+       }
+
+       .register-box { background:#fcdccf; border-radius:4px; padding:15px; text-align:center; margin-bottom:20px; border:1px solid #f9c7b4; } /* Tono salmón/naranja claro */
+       .register-box .register-btn {
+           display:inline-block;
+           background:#cc6600; /* Naranja fuerte */
+           color:#fff;
+           text-decoration:none;
+           padding:12px 25px;
+           border-radius:4px;
+           font-weight:700;
+           text-transform:uppercase;
+           box-shadow:0 4px 0 #994c00;
+       }
+       .register-box .register-btn:active { box-shadow:0 1px 0 #994c00; transform:translateY(3px); }
+       .register-box .hint { font-size:13px; color:#5c2d00; margin-top:10px; display:block; }
+
+       aside h4 { margin:15px 0 8px; color:#b05200; font-size:16px; border-bottom:2px solid #f0e0d0; padding-bottom:4px; }
+       .who-list { background:#fffae0; padding:12px; border-radius:4px; border:1px solid #f9eac7; font-size:13px; color:#333; }
+       .who-list ul { margin:5px 0 0 20px; padding:0; list-style-type:square; }
+
+       /* Footer */
+       footer { margin-top:30px; padding:25px 0; color:#777; font-size:12px; text-align:center; background:#e8e3e0; border-top:1px solid #ddd; }
+       footer a { color:#b05200; text-decoration:none; font-weight:600; }
+       footer a:hover { text-decoration:underline; }
+
+       /* Responsive */
+       @media (max-width:1080px) {
+           .wrap { width: 90%; }
+       }
+       @media (max-width:880px){
+           .layout { grid-template-columns: 1fr; }
+           .spaces-grid { grid-template-columns: repeat(2, 1fr); }
+           .program-illustration { float:none; margin: 10px auto; display:block; }
+           header { grid-template-columns: 1fr 1fr; }
+           .login-links { display:none; }
+       }
+       @media (max-width:550px){
+           .spaces-grid { grid-template-columns:1fr; }
+           .tabs { border-radius:0; border-left:none; border-right:none; }
+       }
